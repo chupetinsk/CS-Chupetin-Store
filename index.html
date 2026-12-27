@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta name="theme-color" content="#0c0d0f">
+<title>CHUPETIN STORE</title>
+<link rel="stylesheet" href="css/styles.css?v=20261226k"></head>
+<body>
+<div class="topline"></div>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio"><span class="mark"><img src="img/cs-logo.png" alt="CS"></span><span>CHUPETIN STORE</span></a>
+<nav><a href="#catalogos">Catálogos</a><a href="#historia">Historia</a><a href="#filosofia">Filosofía</a><a href="#terminos">Términos</a></nav>
+<button class="bag" id="bag" type="button" aria-live="polite">BOLSA <span id="count">0</span></button>
+</div></header>
+<div class="cartOverlay" id="cartOverlay" hidden></div>
+<aside class="cartPanel" id="cartPanel" aria-labelledby="cartTitle" aria-hidden="true">
+<div class="cartHead"><div><span class="eyebrow">Tu selección</span><h2 id="cartTitle">Bolsa</h2></div><button class="cartClose" id="cartClose" type="button" aria-label="Cerrar bolsa">×</button></div>
+<div class="cartItems" id="cartItems"></div>
+<div class="cartFoot"><p>Disponibilidad, precio y variante se confirman antes del pago.</p><button class="cartBuy" id="cartBuy" type="button">COMPRAR AHORA</button></div>
+</aside>
+<div class="previewOverlay" id="previewOverlay" hidden></div>
+<section class="productPreview" id="productPreview" aria-labelledby="previewTitle" aria-hidden="true">
+<button class="previewClose" id="previewClose" type="button" aria-label="Cerrar vista previa">×</button>
+<div class="previewMedia" id="previewMedia"></div>
+<div class="previewDetails">
+<span class="eyebrow" id="previewCategory"></span>
+<h2 id="previewTitle"></h2>
+<p class="previewBrand" id="previewBrand"></p>
+<p class="previewDescription" id="previewDescription"></p>
+<p class="previewStock" id="previewStock">Disponibilidad: consultar</p>
+<div class="previewBottom"><strong id="previewPrice"></strong><button class="previewAdd" id="previewAdd" type="button">AGREGAR AL CARRITO</button></div>
+</div>
+</section>
+<main id="inicio">
+<section class="hero"><div class="wrap heroGrid"><div><div class="eyebrow">Tecnología seleccionada · Perú</div><h1>Tu setup.<br>Tu manera.<br><span>Sin presión.</span></h1><p class="lead">Periféricos, audio y accesorios para jugar, trabajar y crear. Comparamos opciones, probamos productos y te ayudamos a elegir lo que realmente necesitas.</p><div class="actions"><a class="btn primary" href="#catalogos">EXPLORAR CATÁLOGOS ↗</a><a class="btn" href="#filosofia">CONOCE CHUPETÍN</a></div></div></div></section>
+<div class="ticker"><div class="wrap tickerIn"><span><b>01</b> Selección multimarca</span><span><b>02</b> Productos testeados</span><span><b>03</b> Asesoría sin presión</span><span><b>04</b> Envíos a todo el Perú</span></div></div>
+
+<section id="catalogos"><div class="wrap"><div class="sectionHead"><div><div class="eyebrow">Catálogos internos</div><h2>Elige tu espacio.</h2></div><p class="muted">Cada línea tiene su propio catálogo, pero comparte la misma lógica: encontrar periféricos que encajen con tu uso y presupuesto.</p></div>
+<div class="tabs" aria-label="Divisiones"><button type="button" class="tab active" data-d="gaming" aria-pressed="true">CS.G Gaming</button><button type="button" class="tab" data-d="office" aria-pressed="false">CS.OFF Office</button><button type="button" class="tab" data-d="essentials" aria-pressed="false">CS.ESSE Essentials</button></div>
+<div class="filters"><input type="search" id="q" placeholder="Buscar en esta división" aria-label="Buscar productos"><select id="brand" aria-label="Marca"></select><select id="sort" aria-label="Ordenar"><option value="">Orden original</option><option value="az">Nombre A–Z</option><option value="za">Nombre Z–A</option></select></div>
+<div class="chips" id="chips" aria-label="Categorías"></div>
+<p class="muted" id="total" aria-live="polite"></p>
+
+<div class="catalog active" id="gaming">
+<div class="catalogBanner"><div><strong>CS.G — Gaming</strong><p>Equipamiento para jugar, competir y personalizar tu setup.</p></div></div>
+<div class="subcat"><div class="subHead"><h3>Mouse pads</h3></div><div class="grid">
+<article class="card"><div class="photo"><span class="tag">CONTROL</span><img loading="lazy" referrerpolicy="no-referrer" src="img/razer-gigantus-v2.jpg" alt="Razer Gigantus V2 Large"></div><div class="body"><div class="brandline">RAZER</div><h4>Gigantus V2 — Large</h4><p>Superficie de tela microtejida y base antideslizante.</p><div class="bottom"><span class="price">Consultar</span><button class="ask" onclick="ask('Razer Gigantus V2')">CONSULTAR</button></div></div></article>
+</div></div>
+<div class="subcat"><div class="subHead"><h3>Mouse</h3></div><div class="grid">
+<article class="card"><div class="photo"><span class="tag">LIGHTSPEED</span><img loading="lazy" referrerpolicy="no-referrer" src="img/logitech-g305.jpg" alt="Logitech G305 Lightspeed"></div><div class="body"><div class="brandline">LOGITECH G</div><h4>G305 LIGHTSPEED</h4><p>Mouse inalámbrico con sensor HERO y seis botones.</p><div class="bottom"><span class="price">S/ 164</span><button class="ask" onclick="ask('Logitech G305')">CONSULTAR</button></div></div></article>
+</div></div>
+<div class="subcat"><div class="subHead"><h3>Teclados</h3></div><div class="grid">
+<article class="card"><div class="photo"><span class="tag">BLACK / 75%</span><img loading="lazy" referrerpolicy="no-referrer" src="img/aula-f75-negro.jpg" alt="AULA F75 Pro Negro"></div><div class="body"><div class="brandline">AULA</div><h4>F75 Pro — Negro</h4><p>75%, gasket, hot-swap y conexión triple modo.</p><div class="bottom"><span class="price">Consultar</span><button class="ask" onclick="ask('AULA F75 Pro Negro')">CONSULTAR</button></div></div></article>
+</div></div>
+<div class="subcat"><div class="subHead"><h3>Audífonos</h3></div><div class="grid">
+<article class="card"><div class="photo"><span class="tag">WIRED</span><img loading="lazy" referrerpolicy="no-referrer" src="img/hyperx-cloud-iii.jpg" alt="HyperX Cloud III"></div><div class="body"><div class="brandline">HYPERX</div><h4>Cloud III</h4><p>Diadema acolchada, micrófono desmontable y audio cableado.</p><div class="bottom"><span class="price">Consultar</span><button class="ask" onclick="ask('HyperX Cloud III')">CONSULTAR</button></div></div></article>
+</div></div>
+</div>
+
+<div class="catalog" id="office">
+<div class="catalogBanner"><div><strong>CS.OFF — Office</strong><p>Herramientas cómodas y funcionales para trabajar y crear.</p></div></div>
+<div class="subcat"><div class="subHead"><h3>Mouse pads</h3></div><div class="grid">
+<article class="card"><div class="photo"><span class="tag">DESK MAT</span><img loading="lazy" referrerpolicy="no-referrer" src="img/logitech-studio-series-desk-mat.jpg" alt="Logitech Studio Series Desk Mat"></div><div class="body"><div class="brandline">LOGITECH</div><h4>Studio Series Desk Mat</h4><p>Superficie amplia y suave para un escritorio de trabajo.</p><div class="bottom"><span class="price">S/ 54</span><button class="ask" onclick="ask('Logitech Studio Series Desk Mat')">CONSULTAR</button></div></div></article>
+</div></div>
+<div class="subcat"><div class="subHead"><h3>Mouse</h3></div><div class="grid">
+<article class="card"><div class="photo"><span class="tag">PRODUCTIVITY</span><img loading="lazy" referrerpolicy="no-referrer" src="img/logitech-mx-master-3s.jpg" alt="Logitech MX Master 3S"></div><div class="body"><div class="brandline">LOGITECH</div><h4>MX Master 3S</h4><p>Mouse inalámbrico orientado a productividad y control.</p><div class="bottom"><span class="price">S/ 424</span><button class="ask" onclick="ask('Logitech MX Master 3S')">CONSULTAR</button></div></div></article>
+</div></div>
+<div class="subcat"><div class="subHead"><h3>Teclados</h3></div><div class="grid">
+<article class="card"><div class="photo"><span class="tag">FULL SIZE</span><img loading="lazy" referrerpolicy="no-referrer" src="img/logitech-mx-keys-s.jpg" alt="Logitech MX Keys S"></div><div class="body"><div class="brandline">LOGITECH</div><h4>MX Keys S</h4><p>Teclado inalámbrico para escritura y productividad.</p><div class="bottom"><span class="price">Consultar</span><button class="ask" onclick="ask('Logitech MX Keys S')">CONSULTAR</button></div></div></article>
+</div></div>
+<div class="subcat"><div class="subHead"><h3>Audífonos</h3></div><div class="grid">
+<article class="card"><div class="photo"><span class="tag">CALLS</span><img loading="lazy" referrerpolicy="no-referrer" src="img/logitech-zone-300.jpg" alt="Logitech Zone 300"></div><div class="body"><div class="brandline">LOGITECH</div><h4>Zone 300</h4><p>Audífonos para videollamadas y trabajo diario.</p><div class="bottom"><span class="price">S/ 354</span><button class="ask" onclick="ask('Logitech Zone 300')">CONSULTAR</button></div></div></article>
+</div></div>
+</div>
+
+<div class="catalog" id="essentials">
+<div class="catalogBanner"><div><strong>CS.ESSE — Essentials</strong><p>Accesorios y periféricos para el día a día, sin complicaciones.</p></div></div>
+<div class="subcat"><div class="subHead"><h3>Mouse pads</h3></div><div class="grid">
+<article class="card"><div class="photo"><span class="tag">DESK MAT</span><img loading="lazy" referrerpolicy="no-referrer" src="img/logitech-studio-series-desk-mat.jpg" alt="Logitech Studio Series Desk Mat"></div><div class="body"><div class="brandline">LOGITECH</div><h4>Studio Series Desk Mat</h4><p>Superficie amplia y sencilla para el escritorio diario.</p><div class="bottom"><span class="price">S/ 54</span><button class="ask" onclick="ask('Logitech Studio Series Desk Mat')">CONSULTAR</button></div></div></article>
+</div></div>
+<div class="subcat"><div class="subHead"><h3>Mouse</h3></div><div class="grid">
+<article class="card"><div class="photo"><span class="tag">WIRELESS</span><img loading="lazy" referrerpolicy="no-referrer" src="img/logitech-pebble-m350.jpg" alt="Logitech Pebble M350"></div><div class="body"><div class="brandline">LOGITECH</div><h4>Pebble M350</h4><p>Mouse inalámbrico compacto para estudiar y trabajar.</p><div class="bottom"><span class="price">S/ 139</span><button class="ask" onclick="ask('Logitech Pebble M350')">CONSULTAR</button></div></div></article>
+</div></div>
+<div class="subcat"><div class="subHead"><h3>Teclados</h3></div><div class="grid">
+<article class="card"><div class="photo"><span class="tag">MULTI-DEVICE</span><img loading="lazy" referrerpolicy="no-referrer" src="img/logitech-k380.jpg" alt="Logitech K380 Multi-Device"></div><div class="body"><div class="brandline">LOGITECH</div><h4>K380 Multi-Device</h4><p>Teclado compacto para varios equipos y usos cotidianos.</p><div class="bottom"><span class="price">S/ 224</span><button class="ask" onclick="ask('Logitech K380')">CONSULTAR</button></div></div></article>
+</div></div>
+<div class="subcat"><div class="subHead"><h3>Audífonos</h3></div><div class="grid">
+<article class="card"><div class="photo"><span class="tag">WIRED</span><img loading="lazy" referrerpolicy="no-referrer" src="img/logitech-h390.jpg" alt="Logitech H390"></div><div class="body"><div class="brandline">LOGITECH</div><h4>H390</h4><p>Audífonos con cable y micrófono para clases y reuniones.</p><div class="bottom"><span class="price">S/ 189</span><button class="ask" onclick="ask('Logitech H390')">CONSULTAR</button></div></div></article>
+</div></div>
+</div>
+<div id="empty" hidden><p>No encontramos productos con esos filtros en esta división.</p><button class="btn" type="button" id="clear">Limpiar filtros</button></div>
+<p class="disclaimer">Los productos mostrados son modelos reales de distintas marcas. Su aparición aquí no implica stock disponible, representación oficial ni precio vigente. Consulta disponibilidad y versión exacta antes de comprar.</p>
+</div></section>
+
+<section class="philosophy" id="filosofia"><div class="wrap phil"><div class="frog">🐸</div><div><div class="eyebrow">La filosofía Chupetín</div><blockquote>“No seas sapo.<br><span>Las buenas decisiones</span><br>no se toman con presión.”</blockquote><p>Creemos que elegir tecnología toma su tiempo. Escuchamos qué necesitas, comparamos alternativas y te explicamos lo importante sin apurarte. Tampoco te apuramos para comprar. La idea es que te lleves algo que tenga sentido para ti, tu uso y tu presupuesto.</p></div></div></section>
+
+<section class="terms" id="terminos"><div class="wrap"><div class="eyebrow">Información importante</div><h2>Términos y condiciones.</h2><p class="muted">Borrador de ejemplo para la tienda. Debe completarse con los datos comerciales reales y revisarse antes de publicarlo.</p>
+<details open><summary>1. Identificación y alcance</summary><p>CHUPETÍN STORE es una tienda multimarca de periféricos, accesorios y componentes tecnológicos. La publicación de productos es referencial. La venta se confirma cuando la tienda valida por escrito producto, precio, disponibilidad, pago y entrega.</p></details>
+<details><summary>2. Precios, stock y pedidos</summary><p>Los precios de esta demo no son ofertas vigentes. El precio final, stock, variante y plazo de entrega se confirman antes del pago. Los productos a pedido deben identificarse claramente antes de confirmar la compra.</p></details>
+<details><summary>3. Pagos y comprobantes</summary><p>Los medios de pago serán comunicados por los canales oficiales. Se emitirá el comprobante que corresponda conforme a la normativa tributaria peruana. No realices pagos a cuentas no confirmadas por la tienda.</p></details>
+<details><summary>4. Envíos y recojo</summary><p>El costo, operador, dirección y plazo estimado se informarán previamente. Los plazos de transporte pueden variar por factores ajenos a la tienda. El cliente debe verificar sus datos antes de confirmar.</p></details>
+<details><summary>5. Garantía, cambios y devoluciones</summary><p>Los productos cuentan con las condiciones informadas al momento de la compra y con los derechos reconocidos por la legislación peruana de protección al consumidor. Si detectas una falla, comunícate indicando pedido, producto y descripción del problema. La evaluación técnica no limita los derechos legales del consumidor.</p></details>
+<details><summary>6. Productos reacondicionados</summary><p>Si se ofrecen productos usados, reparados o reacondicionados, se describirán expresamente su condición, intervenciones, accesorios, pruebas y garantía aplicable. Esta demo no ofrece actualmente productos reacondicionados.</p></details>
+<details><summary>7. Datos personales y reclamos</summary><p>Los datos se utilizarán para gestionar consultas, pagos, comprobantes y entregas conforme a la Ley de Protección de Datos Personales del Perú. Antes de publicar, la tienda deberá incorporar una política de privacidad y habilitar el Libro de Reclamaciones que corresponda.</p></details>
+<div class="disclaimer">Antes de publicar: completar titular o razón social, RUC, dirección, contacto, política de privacidad y Libro de Reclamaciones; revisar garantías, cambios, devoluciones y comercio electrónico con asesoría legal peruana.</div>
+</div></section>
+
+<section class="history" id="historia"><div class="wrap"><div class="sectionHead"><div><div class="eyebrow">Historia de Chupetín Store</div><h2>De una lija de skate<br>a un teclado mecánico.</h2></div><p class="muted">La historia continúa. Chupetín Store conserva la personalidad urbana que nació en el skate mientras evoluciona hacia una tienda tecnológica multimarca.</p></div>
+<div class="timeline">
+<article><span>2020</span><div><h3>Chupetín nace como apodo</h3><p>Después de volver de vacaciones en Trujillo y raparse, el fundador recibió el apodo «Chupetín». Más adelante, sus tutoriales de skate en TikTok ayudaron a que el nombre se reconociera.</p></div></article>
+<article><span>2022</span><div><h3>La tienda empieza en la cultura skate</h3><p>Chupetín Store nació como una tienda vinculada al skate, con ropa, lijas y productos de marcas independientes y conocidas de esa escena.</p></div></article>
+<article><span>2024</span><div><h3>La tecnología entra en la historia</h3><p>La universidad y el trabajo redujeron el tiempo de skate. En paralelo, el interés por los periféricos creció y el primer teclado mecánico abrió una nueva etapa.</p></div></article>
+<article><span>2025</span><div><h3>Experiencia comercial y conocimiento de producto</h3><p>El trabajo en PC Master Store y la reventa independiente de mouse ayudaron a conocer el mercado, comparar proveedores y entender las necesidades de los compradores.</p></div></article>
+<article><span>2026</span><div><h3>Chupetín Store vuelve a activarse</h3><p>Tras dejar PC Master Store y volver temporalmente a Perú, se reactivó la tienda. La etapa comenzó validando demanda antes de invertir en inventario y estableciendo contacto directo con proveedores.</p></div></article>
+</div></div></section>
+</main>
+<footer><div class="wrap"><div class="foot"><div><a class="brand" href="#inicio"><span class="mark"><img src="img/cs-logo.png" alt="CS"></span><span>CHUPETIN STORE</span></a><p>Una tienda multimarca que selecciona tecnología por lo que puede ofrecerte, no solo por el nombre que lleva.</p></div><div class="footlinks"><a href="#catalogos">Catálogos</a><a href="#historia">Historia</a><a href="#filosofia">Filosofía</a><a href="#terminos">Términos</a></div></div><div class="copy"><span>© 2026 CHUPETÍN STORE — DEMO</span><span>SI NO HAY SOLUCIÓN, CONSTRUIMOS UNA.</span></div></div></footer>
+<a class="whatsappSide" href="https://walink.co/v4y5wb" target="_blank" rel="noopener noreferrer" aria-label="¿No sabes cuál elegir? Te asesoramos por WhatsApp">
+<span class="whatsappIcon" aria-hidden="true">WA</span>
+<span class="whatsappText"><small>¿NO SABES CUÁL ELEGIR?</small>TE ASESORAMOS</span>
+</a>
+<div class="toast" id="toast"></div>
+<script src="js/catalog-data.js?v=20261226i"></script>
+<script src="js/catalog.js?v=20261226j"></script>
+</body></html>
